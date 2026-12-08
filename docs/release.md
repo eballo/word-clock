@@ -2,6 +2,7 @@
 
 | Version | Date       | Description         |
 |---------|------------|---------------------|
+| v0.23.0 | 2026-12-08 | Matrix box: Pi ports and DC jack through the left wall, keyholes the right way up |
 | v0.22.0 | 2026-12-08 | Bump the uv group across 1 directory with 5 updates |
 | v0.21.0 | 2026-11-23 | Bump fastapi from 0.162.6 to 0.163.0 in the uv group |
 | v0.20.0 | 2026-11-17 | Matrix box: one flat box with the display, Pi and hidden camera, printable on the A1 |
