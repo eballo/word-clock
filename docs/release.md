@@ -2,6 +2,7 @@
 
 | Version | Date       | Description         |
 |---------|------------|---------------------|
+| v0.24.0 | 2026-12-12 | Bump fastapi from 0.165.0 to 0.165.2 in the uv group |
 | v0.23.0 | 2026-12-08 | Matrix box: Pi ports and DC jack through the left wall, keyholes the right way up |
 | v0.22.0 | 2026-12-08 | Bump the uv group across 1 directory with 5 updates |
 | v0.21.0 | 2026-11-23 | Bump fastapi from 0.162.6 to 0.163.0 in the uv group |
